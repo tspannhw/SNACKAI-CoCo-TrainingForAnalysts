@@ -26,8 +26,7 @@ USE DATABASE TB_101;
 | `scripts/lesson_02_answer_key.sql` | Complete solutions with inline comments explaining approach | 1,161 |
 | `notebooks/lesson_02_modern_analytics.ipynb` | Interactive Snowflake Workspace notebook (44 cells) | — |
 | `tests/lesson_02_validation.sql` | 12 automated pre-session environment checks | 193 |
-| [Google Slides (Full, 59 slides)](https://docs.google.com/presentation/d/13KOjcz0xakC44jZQZ7ClQE8qyQTruAFnRafZZoeUD8w/edit) | 59-slide instructor presentation covering all 8 modules | — |
-| [Google Slides (Original, 27 slides)](https://docs.google.com/presentation/d/1jYBKBPgSZHY_oZLvjQxavKiwL7NPdCT8iFQ74D-6Rzk/edit) | Original ~27-slide deck (Modules 1-4 only) | — |
+
 
 ## Curriculum
 
